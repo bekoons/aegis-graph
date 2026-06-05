@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aegis-graph"
+version = "0.1.0"
+description = "A Zero-Trust Multi-Agent Underwriting Engine with JWT-Driven ABAC, Decentralized Tokenization, and Compiled State Fencing"
+readme = "README.md"
+requires-python = ">=3.11"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Security :: Cryptography",
+]
+dependencies = [
+    "langgraph>=0.2.0",
+    "pydantic>=2.6.0",
+    "python-dotenv>=1.0.1",
+    "pyjwt>=2.8.0",
+    "cryptography>=42.0.0",
+    "boto3>=1.34.0",
+    "langchain-core>=0.1.0",
+    "langchain-aws>=0.1.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-mock>=3.12.0"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

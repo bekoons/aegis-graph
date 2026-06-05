@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments & Dependencies
+.venv/
+venv/
+ENV/
+env/
+pyproject.toml.lock
+
+# Security / Secret management configuration
+.env
+.env.*
+*.pem
+*.key

@@ -1,10 +1,12 @@
-# AegisGraph: A Security Pattern Library for Multi-Agent LLM Systems
+# AegisGraph: A Security-First Multi-Agent Underwriting Prototype
 
 For the full architectural breakdown and threat modeling decisions behind this implementation, read the writeup here:
 
 👉 docs/writeup.md
 
-This is a pattern library, not a production system. AegisGraph is a multi-agent commercial underwriting prototype built with LangGraph and Amazon Bedrock, designed to stress-test security boundaries in a more realistic agent architecture than [secure-agentic-rag-insurance](https://github.com/bekoons/secure-agentic-rag-insurance). The goal is to document exactly where hard application-layer boundaries need to live before you build something real on top of them.
+AegisGraph is a functional multi-agent commercial underwriting prototype built with LangGraph and Amazon Bedrock. It actually runs: it verifies identity cryptographically, strips PII before anything touches the model, retrieves partitioned tenant data, runs a live Bedrock inference call, and validates the output through a strict type firewall before returning a structured risk assessment.
+
+It's not production-ready, but it's not just a pattern library either. The goal is to demonstrate what security-aware agent design looks like in a system that does real work, and to document exactly where the hard boundaries need to live before you build something real on top of it. The patterns established here build directly on [secure-agentic-rag-insurance](https://github.com/bekoons/secure-agentic-rag-insurance) and form the security foundation for a larger project currently in development.
 
 ---
 

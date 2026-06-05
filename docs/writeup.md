@@ -2,7 +2,7 @@
 
 [secure-agentic-rag-insurance](https://github.com/bekoons/secure-agentic-rag-insurance) established the baseline: treat the LLM as an untrusted runtime and enforce your security constraints at the application layer. AegisGraph builds on that with a more realistic architecture, adding cryptographic identity verification, a dynamic PII tokenization proxy, and a Pydantic type firewall on model outputs.
 
-Before anything else: this is a pattern library, not a production system. The goal is to stress-test architectural decisions in a multi-agent context and document exactly where the hard boundaries need to live. If you're looking for a deployable underwriting engine, this isn't it. If you're trying to understand how to think about security in agentic systems before you build one, that's what this is for.
+Before anything else: this is not a production system, but it's not purely a pattern library either. AegisGraph actually runs. It verifies identity, strips PII, retrieves tenant data, makes live Bedrock inference calls, and returns a structured underwriting risk assessment. The goal is to demonstrate what security-aware agent design looks like in a system that does real work, and to document exactly where the hard boundaries need to live before you scale it up.
 
 ---
 
